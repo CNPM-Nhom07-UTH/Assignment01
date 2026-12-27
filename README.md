@@ -1,2 +1,2 @@
-# Assignment01
-Software Engineering Project - Group 07
+# Group 07 Exercise 1 - Use Case Diagram
+**System:** Learning Exchange Forum System
